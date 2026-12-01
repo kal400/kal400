@@ -1,71 +1,95 @@
-<div align="left">
+<div align="center">
 
-# Kalab Awoke
+<h1>Hi, I'm Kalab Awoke</h1>
 
-**Full-Stack Developer & UI Engineer** — *React · Next.js · TypeScript · Supabase*  
-`Addis Ababa, Ethiopia` · Building clear interfaces and dependable systems.
+<h3>Full-Stack Developer & UI Engineer — React · Next.js · TypeScript · Supabase</h3>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kalab--portfolio.vercel.app-1f2422?style=flat-square&logo=vercel&logoColor=eab866)](https://kalab-portfolio.vercel.app)
-[![Email](https://img.shields.io/badge/Email-kaleabawoe%40gmail.com-2d4359?style=flat-square&logo=gmail&logoColor=white)](mailto:kaleabawoe@gmail.com)
-<!-- Add your LinkedIn / Telegram if you want:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
--->
+<p>
+  Addis Ababa, Ethiopia · Open to Full-Stack Roles & Selected Freelance Projects
+  <br />
+  Building clear, tactile interfaces backed by dependable databases, auth, and full-stack architecture.
+</p>
+
+<p>
+  <a href="https://kalab-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1F2422?style=for-the-badge&logo=vercel&logoColor=EAB866" alt="Portfolio" /></a>
+  <a href="mailto:kaleabawoe@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/kal400"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 </div>
 
 ---
 
-### About
+### About me
 
-- **Focus:** Frontend precision backed by solid full-stack architecture — responsive design systems, authentication, and real-time PostgreSQL data flows.
-- **Craft:** Blending editorial typography and fluid motion with strict TypeScript, row-level security (RLS), and clean state management.
-- **Open to:** Full-stack / frontend engineering roles and selected freelance builds.
+- **Building:** Editorial web experiences, design systems, and full-stack TypeScript apps with **React 19, Next.js, and Supabase**
+- **Focus:** Responsive UI craft, fluid motion, strict type safety, **PostgreSQL**, and row-level security (**RLS**)
+- **Portfolio:** Live showcase & isolated owner CMS at **[kalab-portfolio.vercel.app](https://kalab-portfolio.vercel.app)**
+- **Contact:** **[kaleabawoe@gmail.com](mailto:kaleabawoe@gmail.com)**
 
 ---
 
 ### Selected Work
 
-#### 01 · [Editorial Portfolio & Admin CMS](https://github.com/kal400/portfolio-) · [`Live ↗`](https://kalab-portfolio.vercel.app)
-`React 19` · `Vite` · `Framer Motion` · `Supabase` · `PostgreSQL`
-- Built a custom editorial portfolio featuring interactive UI previews, SVG portrait art, and a golden-hour dark mode with Studio Lamp transitions.
-- Engineered an isolated owner Admin Console with Supabase Auth, RLS-protected storage uploads, and live content/CV management.
+#### [Editorial Portfolio & Admin CMS](https://github.com/kal400/portfolio-) · [`Live ↗`](https://kalab-portfolio.vercel.app)
+Custom developer portfolio and isolated admin console built with **React 19, Vite, Framer Motion, and Supabase**. Features custom SVG portrait art, interactive mini-previews, a warm-amber golden-hour dark mode with Studio Lamp transitions, and Supabase Auth + RLS storage management.
 
-#### 02 · [Scrum — Task Management Workspace](https://github.com/kal400/scrum) · [`Live ↗`](https://scrum-sand.vercel.app)
-`Next.js 16` · `React 19` · `TypeScript` · `Supabase` · `TanStack Query` · `shadcn/ui` · `Recharts`
-- Full-stack sprint and task management platform with React Hook Form + Zod validation, data visualizations, and server/client auth flows.
+#### [Scrum — Task Management Workspace](https://github.com/kal400/scrum) · [`Live ↗`](https://scrum-sand.vercel.app)
+Full-stack sprint and task management application built with **Next.js 16, React 19, TypeScript, Supabase, TanStack Query, Recharts, Zod, and shadcn/ui**. Includes authenticated workspaces, validated forms, and interactive progress charts.
 
-#### 03 · [Damena Construction Materials ERP](https://github.com/kal400/Damena-Construction-Materials-ERP) · [`Live ↗`](https://damena-construction-materials.vercel.app)
-`Next.js` · `TypeScript` · `Supabase Auth & RLS` · `PostgreSQL RPCs` · `Tailwind CSS`
-- Business operations ERP (Amharic UI) covering cement/stock inventory, daily block production, database-enforced pricing & sales, payroll, and owner audit reports.
+#### [Damena Construction Materials ERP](https://github.com/kal400/Damena-Construction-Materials-ERP) · [`Live ↗`](https://damena-construction-materials.vercel.app)
+Production operations ERP (Amharic UI) built with **Next.js, TypeScript, Supabase Auth, and PostgreSQL RPCs**. Handles cement/stock inventory, daily block production, database-enforced sales & pricing, worker payroll, and owner audit reports.
 
 ---
 
-### Stack
+### Languages & Tools
 
-**Frontend**  
-![TypeScript](https://img.shields.io/badge/TypeScript-1f2422?style=flat-square&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React_19-1f2422?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-1f2422?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1f2422?style=flat-square&logo=tailwindcss&logoColor=38B2AC)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-1f2422?style=flat-square&logo=framer&logoColor=eab866)
-![Vite](https://img.shields.io/badge/Vite-1f2422?style=flat-square&logo=vite&logoColor=646CFF)
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-**Backend & Data**  
-![Supabase](https://img.shields.io/badge/Supabase-1f2422?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2422?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Node.js](https://img.shields.io/badge/Node.js-1f2422?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Zod](https://img.shields.io/badge/Zod-1f2422?style=flat-square&logo=zod&logoColor=3E67B1)
+<p>
+  <img src="https://img.shields.io/badge/React_19-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+</p>
 
-**Workflow**  
-![Git](https://img.shields.io/badge/Git-1f2422?style=flat-square&logo=git&logoColor=F05032)
-![Vercel](https://img.shields.io/badge/Vercel-1f2422?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1f2422?style=flat-square&logo=figma&logoColor=F24E1E)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+</p>
 
 ---
 
-### Activity
+### GitHub Stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kal400&show_icons=true&bg_color=1f2422&title_color=eab866&icon_color=9bc0d3&text_color=ecefe9&border_color=353d39" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kal400&layout=compact&bg_color=1f2422&title_color=eab866&text_color=ecefe9&border_color=353d39" height="165" alt="Top Languages" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kal400&theme=gruvbox" height="185" alt="Kalab GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kal400&theme=gruvbox" height="185" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kal400&background=1f2422&border=353d39&ring=eab866&fire=eab866&currStreakLabel=9bc0d3&sideLabels=ecefe9&currStreakNum=ecefe9&sideNums=ecefe9&dates=9ca6a0" alt="GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>Open to full-stack engineering roles and thoughtful product builds.</i>
 </p>
