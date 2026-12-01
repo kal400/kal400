@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Kalab Awoke — Full-Stack Developer and UI Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2422" />
+      <stop offset="62%" stop-color="#222a2b" />
+      <stop offset="100%" stop-color="#263542" />
+    </linearGradient>
+    <radialGradient id="moon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4d494" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#eab866" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#eab866" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#eab866" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#9bc0d3" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#1f2422" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes orbFloat {
+        0%, 100% { transform: translateY(0px); opacity: 0.92; }
+        50% { transform: translateY(-4px); opacity: 1; }
+      }
+      @keyframes ping {
+        0% { transform: scale(1); opacity: 0.7; }
+        70%, 100% { transform: scale(2.2); opacity: 0; }
+      }
+      .orb { animation: orbFloat 5s ease-in-out infinite; }
+      .dot-ping { transform-origin: 56px 232px; animation: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="280" rx="16" fill="url(#bg-dark)" stroke="#353d39" stroke-width="1.5" />
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#757f78" stroke-width="0.75" opacity="0.24">
+    <path d="M620 20V260M845 20V260M595 52H870M595 140H870M595 228H870" />
+    <path d="M614 52H626M620 46V58M839 52H851M845 46V58M614 228H626M620 222V234" />
+  </g>
+
+  <!-- Glowing Moon Orb -->
+  <g class="orb">
+    <circle cx="645" cy="78" r="64" fill="url(#moon-glow)" />
+    <circle cx="645" cy="78" r="24" fill="#eab866" opacity="0.78" />
+    <circle cx="654" cy="72" r="20" fill="#212828" />
+  </g>
+
+  <!-- Portrait Silhouette Emblem -->
+  <circle cx="755" cy="145" r="108" fill="url(#halo-dark)" />
+  <g transform="translate(682, 46) scale(0.37)">
+    <path d="M276 30C335 18 401 53 397 119C394 160 367 185 401 223C425 250 468 271 468 322C470 380 412 397 358 419C301 442 279 497 222 512C162 528 88 479 61 432C26 373 67 308 111 273C152 240 164 215 164 170C163 112 179 47 236 34C249 31 263 30 276 30Z" fill="#4a443a" stroke="#dfe4df" stroke-width="4" />
+    <path d="M276 30C335 18 401 53 397 119C394 160 367 185 401 223C425 250 468 271 468 322C470 380 412 397 358 419C301 442 279 497 222 512C162 528 88 479 61 432C26 373 67 308 111 273C152 240 164 215 164 170C163 112 179 47 236 34C249 31 263 30 276 30Z" transform="translate(-10 8)" fill="none" stroke="#eab866" stroke-width="2" opacity="0.55" />
+    <text x="255" y="295" text-anchor="middle" class="f" font-size="112" font-weight="700" fill="#ecefe9" letter-spacing="-4">KA</text>
+  </g>
+  <text x="756" y="254" text-anchor="middle" class="mono" font-size="10.5" fill="#9ca6a0" letter-spacing="1.4">ADDIS ABABA · UTC+3</text>
+
+  <!-- Left Copy -->
+  <text x="42" y="54" class="mono" font-size="11.5" fill="#9bc0d3" letter-spacing="2">KALAB AWOKE / PORTFOLIO MIRROR</text>
+  <text x="42" y="106" class="f" font-size="34" font-weight="700" fill="#ecefe9" letter-spacing="-1">Full-stack development,</text>
+  <text x="42" y="146" class="f" font-size="34" font-weight="700" fill="#a8b5b0" letter-spacing="-1">with an eye for design.</text>
+  <text x="42" y="186" class="f" font-size="15" fill="#b4beb9">Clear interfaces, fluid motion, and dependable Supabase &amp; PostgreSQL systems.</text>
+
+  <!-- Status pill -->
+  <rect x="40" y="216" width="278" height="32" rx="16" fill="#27352c" stroke="#3b5444" stroke-width="1" />
+  <circle cx="56" cy="232" r="4.5" fill="#7ee787" class="dot-ping" />
+  <circle cx="56" cy="232" r="4.5" fill="#7ee787" />
+  <text x="72" y="236.5" class="f" font-size="12.5" font-weight="500" fill="#bedec4">Available for full-stack &amp; UI roles</text>
+</svg>
